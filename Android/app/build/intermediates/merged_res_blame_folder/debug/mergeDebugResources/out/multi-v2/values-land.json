@@ -1,0 +1,56 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.sopm.improvememory.app-mergeDebugResources-22:/values-land/values-land.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\noby\\Downloads\\Improve Memory 2.0-new\\Android\\app\\src\\main\\res\\values-land\\dimens.xml",
+                    "from": {
+                        "startLines": "7,6,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "362,312,206,258",
+                        "endColumns": "54,49,51,53",
+                        "endOffsets": "412,357,253,307"
+                    },
+                    "to": {
+                        "startLines": "5,6,7,8",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "264,319,369,421",
+                        "endColumns": "54,49,51,53",
+                        "endOffsets": "314,364,416,470"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\noby\\.gradle\\caches\\9.8.2\\transforms\\84ea418cd953e8d0286f6ee32d70b3d5\\transformed\\appcompat-1.8.0\\res\\values-land\\values-land.xml",
+                    "from": {
+                        "startLines": "-1,-1,-1",
+                        "startColumns": "-1,-1,-1",
+                        "startOffsets": "-1,-1,-1"
+                    },
+                    "to": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,125,196",
+                        "endColumns": "69,70,67",
+                        "endOffsets": "120,191,259"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-mergeDebugResources-22:\\values-land\\values-land.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\noby\\.gradle\\caches\\9.8.2\\transforms\\84ea418cd953e8d0286f6ee32d70b3d5\\transformed\\appcompat-1.8.0\\res\\values-land\\values-land.xml",
+                    "from": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,125,196",
+                        "endColumns": "69,70,67",
+                        "endOffsets": "120,191,259"
+                    }
+                }
+            ]
+        }
+    ]
+}

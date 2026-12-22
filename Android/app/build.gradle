@@ -1,0 +1,46 @@
+apply plugin: "com.android.application"
+
+android {
+    namespace "com.sopm.improvememory"
+    compileSdk 37
+    buildToolsVersion "36.0.0"
+
+    defaultConfig {
+        applicationId "com.sopm.improvememory"
+        minSdk 26
+        targetSdk 37
+        versionCode 1
+        versionName "2.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation "androidx.appcompat:appcompat:1.8.0"
+}
+
+// The offline Gradle cache only contains certain versions of these libraries.
+configurations.all {
+    resolutionStrategy {
+        force "androidx.tracing:tracing:1.1.0"
+        eachDependency { details ->
+            if (details.requested.group == "androidx.lifecycle") {
+                details.useVersion "2.10.0"
+            }
+            if (details.requested.group == "androidx.core" &&
+                    (details.requested.name == "core" || details.requested.name == "core-ktx")) {
+                details.useVersion "1.19.1"
+            }
+        }
+    }
+}

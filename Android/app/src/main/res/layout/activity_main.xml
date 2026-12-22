@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_header"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="20dp">
+
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:contentDescription="@string/school"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_memory" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="Improve Memory"
+                    android:textColor="@color/primary_dark"
+                    android:textSize="26sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/school"
+                    android:textColor="@color/primary_dark"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/tagline"
+                    android:textColor="@color/primary"
+                    android:textSize="12sp"
+                    android:textStyle="italic" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                style="@style/Text.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="Tests" />
+
+            <LinearLayout
+                android:id="@+id/btnIntro"
+                style="@style/MenuCard">
+
+                <TextView
+                    style="@style/MenuBadge"
+                    android:backgroundTint="#5E93A8"
+                    android:text="I" />
+
+                <LinearLayout style="@style/MenuTexts">
+                    <TextView style="@style/MenuTitle" android:text="@string/intro_test" />
+                    <TextView style="@style/MenuSubtitle" android:text="20 elements &#183; 6 seconds each" />
+                </LinearLayout>
+
+                <TextView style="@style/MenuChevron" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/btnTraining"
+                style="@style/MenuCard">
+
+                <TextView
+                    style="@style/MenuBadge"
+                    android:backgroundTint="@color/primary"
+                    android:text="T" />
+
+                <LinearLayout style="@style/MenuTexts">
+                    <TextView style="@style/MenuTitle" android:text="@string/training" />
+                    <TextView style="@style/MenuSubtitle" android:text="Practice with your own settings" />
+                </LinearLayout>
+
+                <TextView style="@style/MenuChevron" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/btnExam"
+                style="@style/MenuCard">
+
+                <TextView
+                    style="@style/MenuBadge"
+                    android:backgroundTint="#B5503F"
+                    android:text="E" />
+
+                <LinearLayout style="@style/MenuTexts">
+                    <TextView style="@style/MenuTitle" android:text="@string/exam" />
+                    <TextView style="@style/MenuSubtitle" android:text="Timed test &#183; 2 minute limit" />
+                </LinearLayout>
+
+                <TextView style="@style/MenuChevron" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/btnCards"
+                style="@style/MenuCard">
+
+                <TextView
+                    style="@style/MenuBadge"
+                    android:backgroundTint="#2E7D6B"
+                    android:text="C" />
+
+                <LinearLayout style="@style/MenuTexts">
+                    <TextView style="@style/MenuTitle" android:text="@string/cards_test" />
+                    <TextView style="@style/MenuSubtitle" android:text="Memorize a deck of cards" />
+                </LinearLayout>
+
+                <TextView style="@style/MenuChevron" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Text.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="8dp"
+                android:text="More" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:id="@+id/btnStatistics"
+                    style="@style/MenuCardHalf">
+
+                    <TextView
+                        style="@style/MenuBadge"
+                        android:backgroundTint="#6B8E4E"
+                        android:text="S" />
+
+                    <TextView style="@style/MenuTitle" android:text="@string/statistics" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/btnOptions"
+                    style="@style/MenuCardHalf"
+                    android:layout_marginStart="10dp">
+
+                    <TextView
+                        style="@style/MenuBadge"
+                        android:backgroundTint="#8A6FB0"
+                        android:text="O" />
+
+                    <TextView style="@style/MenuTitle" android:text="@string/options" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/btnHelp"
+                style="@style/MenuCard">
+
+                <TextView
+                    style="@style/MenuBadge"
+                    android:backgroundTint="#6E7B8B"
+                    android:text="H" />
+
+                <LinearLayout style="@style/MenuTexts">
+                    <TextView style="@style/MenuTitle" android:text="@string/help" />
+                    <TextView style="@style/MenuSubtitle" android:text="How the tests work &#183; about" />
+                </LinearLayout>
+
+                <TextView style="@style/MenuChevron" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="@string/offline_note"
+                android:textColor="@color/text_secondary"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
+

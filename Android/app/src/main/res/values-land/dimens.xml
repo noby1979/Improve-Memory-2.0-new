@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Landscape screens (phones, tablets, emulators like BlueStacks) have
+         much less vertical room, so keep the memorizing stage large. -->
+    <dimen name="memorize_stage_margin">8dp</dimen>
+    <dimen name="memorize_stage_padding">10dp</dimen>
+    <dimen name="memorize_ring_size">64dp</dimen>
+    <dimen name="memorize_controls_margin">8dp</dimen>
+</resources>

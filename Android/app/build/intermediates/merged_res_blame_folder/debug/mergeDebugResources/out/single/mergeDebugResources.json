@@ -1,0 +1,102 @@
+[
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\layout_activity_math.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\layout\\activity_math.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\drawable_bg_playing_card.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\drawable\\bg_playing_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\layout_activity_recall.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\layout\\activity_recall.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\layout_header_bar.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\layout\\header_bar.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\layout_activity_memorize.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\layout\\activity_memorize.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\drawable_bg_input.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\drawable\\bg_input.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\layout_activity_options.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\layout\\activity_options.xml"
+    },
+    {
+        "merged": "com.sopm.improvememory.app-debug-24:/layout_activity_memorize.xml.flat",
+        "source": "com.sopm.improvememory.app-main-26:/layout/activity_memorize.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\drawable_bg_header.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\drawable\\bg_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\drawable_bg_chip.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\drawable\\bg_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\drawable_btn_primary.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\drawable\\btn_primary.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\drawable_bg_pic_option.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\drawable\\bg_pic_option.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\layout_activity_setup.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\layout\\activity_setup.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\layout_activity_statistics.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\layout\\activity_statistics.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\layout_activity_results.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\layout\\activity_results.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\drawable_ic_memory.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\drawable\\ic_memory.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\drawable_bg_badge.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\drawable\\bg_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\drawable_btn_secondary.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\drawable\\btn_secondary.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\layout_activity_help.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\layout\\activity_help.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\drawable_bg_card.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\drawable\\bg_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\drawable_pm_logo.jpg.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\drawable\\pm_logo.jpg"
+    },
+    {
+        "merged": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-debug-24:\\drawable_bg_stage.xml.flat",
+        "source": "C:\\Users\\noby\\.gradle\\daemon\\9.8.2\\com.sopm.improvememory.app-main-26:\\drawable\\bg_stage.xml"
+    }
+]

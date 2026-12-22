@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="memorize_stage_margin">16dp</dimen>
+    <dimen name="memorize_stage_padding">16dp</dimen>
+    <dimen name="memorize_ring_size">84dp</dimen>
+    <dimen name="memorize_controls_margin">16dp</dimen>
+</resources>

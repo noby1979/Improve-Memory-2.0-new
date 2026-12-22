@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/HeaderBar"
+    android:fitsSystemWindows="true">
+
+    <TextView
+        android:id="@+id/btnBack"
+        style="@style/BackButton" />
+
+    <TextView
+        android:id="@+id/headerTitle"
+        style="@style/HeaderTitle" />
+
+    <TextView
+        android:id="@+id/headerAction"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackground"
+        android:padding="8dp"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp"
+        android:visibility="gone" />
+</LinearLayout>

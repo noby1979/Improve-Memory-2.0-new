@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <include layout="@layout/header_bar" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <ImageView
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:contentDescription="@string/school"
+                    android:src="@drawable/ic_memory" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif-medium"
+                        android:text="Improve Memory 2"
+                        android:textColor="@color/text"
+                        android:textSize="18sp" />
+
+                    <TextView
+                        android:id="@+id/helpVersion"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:adjustViewBounds="true"
+                android:contentDescription="@string/school"
+                android:scaleType="fitCenter"
+                android:src="@drawable/pm_logo" />
+
+            <TextView
+                style="@style/Text.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="Overview" />
+
+            <TextView
+                style="@style/HelpBody"
+                android:text="Improve Memory trains memorization using the techniques of the School of Phenomenal Memory. Every test shows a series of elements one by one; you memorize them, optionally solve a few distracting arithmetic exercises, and then repeat the elements in their original order. Elements can be text, numbers, pictures or playing cards." />
+
+            <TextView
+                style="@style/Text.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Test kinds" />
+
+            <TextView
+                style="@style/HelpBody"
+                android:text="Text and Digits: the test consists of numbers and words from the selected modules.\n\nPictures: every element is a picture.\n\nAll Modules: a combination of text, numbers and pictures." />
+
+            <TextView
+                style="@style/Text.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Tests" />
+
+            <TextView
+                style="@style/HelpBody"
+                android:text="Introductory Test: 20 elements shown for six seconds each. It familiarizes you with the software and gives a first impression of your memorization skill.\n\nTraining: the same flow with your own settings (number of elements, timer per element, modules, exercises). There is no total time limit.\n\nExam: 20 elements by default with no per-element timer, but a two-minute limit to view all elements. Your result is graded against the expected norm.\n\nCards Test: memorize one or more shuffled decks of cards. After the exercises, pick the cards in the order you saw them." />
+
+            <TextView
+                style="@style/Text.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Entering answers" />
+
+            <TextView
+                style="@style/HelpBody"
+                android:text="For text and numbers, type the element you remember and press Next.\n\nFor pictures, tap the picture you saw at that position, then press Next.\n\nFor cards, choose the suit and rank, then press Next.\n\nA wrong arithmetic answer is not accepted: solve the exercise correctly to continue. After the last element a summary shows your score, and the results table compares every original element with your answer." />
+
+            <TextView
+                style="@style/Text.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Options" />
+
+            <TextView
+                style="@style/HelpBody"
+                android:text="Options are stored separately for Training, Exam and the Cards Test, and for each test kind, exactly like the original program. You can change the number of elements (1-1000), the timer, the number range, the modules used for text, whether elements may repeat, serial numbers and the arithmetic exercises." />
+
+            <TextView
+                style="@style/Text.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Statistics" />
+
+            <TextView
+                style="@style/HelpBody"
+                android:text="Every completed test is saved on this device. The Statistics screen shows the number of tests, your average and best accuracy, a chart of recent results and the full history." />
+
+            <TextView
+                style="@style/Text.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Offline edition" />
+
+            <TextView
+                style="@style/HelpBody"
+                android:text="@string/offline_note" />
+
+            <TextView
+                style="@style/HelpBody"
+                android:layout_marginTop="18dp"
+                android:text="@string/tagline"
+                android:textStyle="italic" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
+
